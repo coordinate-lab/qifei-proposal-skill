@@ -30,7 +30,7 @@ from pathlib import Path
 
 SKILL_ROOT = Path(__file__).resolve().parent.parent
 INSTALL_RECORD = SKILL_ROOT / ".install.json"  # written by install_skills.py
-REPO = os.environ.get("QIFEI_UPDATE_REPO") or "chenxupeng1990-eng/qifei-proposal-skill"
+REPO = os.environ.get("QIFEI_UPDATE_REPO") or "coordinate-lab/qifei-proposal-skill"
 TIMEOUT = 3
 
 
