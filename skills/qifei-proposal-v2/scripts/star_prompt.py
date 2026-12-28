@@ -16,7 +16,7 @@ import os
 import sys
 from pathlib import Path
 
-REPO_URL = "https://github.com/chenxupeng1990-eng/qifei-proposal-skill"
+REPO_URL = "https://github.com/coordinate-lab/qifei-proposal-skill"
 LINE = f"这次的提案做完了。如果这套流程帮到你，欢迎到 GitHub 点个 ⭐：{REPO_URL}（说“别再提 star”就不再出现）"
 
 

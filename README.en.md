@@ -12,7 +12,7 @@
 <p align="center">If it helps you, please give it a ⭐ so more people making proposals can find it.</p>
 
 <p align="center">
-  <a href="https://github.com/coordinate-lab/qifei-proposal-skill/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/coordinate-lab/qifei-proposal-skill?style=flat-square&color=f5b301&logo=github"></a> <img alt="Version" src="https://img.shields.io/badge/version-0.3.2-ff5f4d?style=flat-square"> <img alt="HTML Motion Stage" src="https://img.shields.io/badge/HTML_Presenter-Dual--Screen_%26_Motion-c89d4a?style=flat-square"> <img alt="Tests" src="https://img.shields.io/badge/tests-295%20passing-1f8b4c?style=flat-square"> <img alt="Python" src="https://img.shields.io/badge/Python-3.9%2B-3776ab?style=flat-square"> <img alt="Node" src="https://img.shields.io/badge/Node.js-18%2B-339933?style=flat-square"> <img alt="Platform" src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-111827?style=flat-square"> <img alt="License" src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-6b7280?style=flat-square">
+  <a href="https://github.com/coordinate-lab/qifei-proposal-skill/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/coordinate-lab/qifei-proposal-skill?style=flat-square&color=f5b301&logo=github"></a> <img alt="Version" src="https://img.shields.io/badge/version-0.4.0-ff5f4d?style=flat-square"> <img alt="HTML Motion Stage" src="https://img.shields.io/badge/HTML_Presenter-Dual--Screen_%26_Motion-c89d4a?style=flat-square"> <img alt="Tests" src="https://img.shields.io/badge/tests-295%20passing-1f8b4c?style=flat-square"> <img alt="Python" src="https://img.shields.io/badge/Python-3.9%2B-3776ab?style=flat-square"> <img alt="Node" src="https://img.shields.io/badge/Node.js-18%2B-339933?style=flat-square"> <img alt="Platform" src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-111827?style=flat-square"> <img alt="License" src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-6b7280?style=flat-square">
 </p>
 
 <p align="center">
@@ -313,7 +313,7 @@ Not locked to any single model or subscription. `doctor.py` probes real local an
 
 ## Status
 
-Active development lives on [`codex/qifei-proposal-base`](https://github.com/coordinate-lab/qifei-proposal-skill/tree/codex/qifei-proposal-base) (baseline `v0.3.2`, now including the upcoming `v0.3.3` offline HTML presenter, native dual-screen stage, tiered motion spec and pacing guardrail). All **295 Python tests** pass. Real-world feedback and issues are welcome.
+Active development lives on [`codex/qifei-proposal-base`](https://github.com/coordinate-lab/qifei-proposal-skill/tree/codex/qifei-proposal-base) (current release `v0.4.0`: deck makeover, offline HTML presenter with dual-screen stage, editable HTML, animated PPTX and scene font sets). All **295 Python tests** pass. Real-world feedback and issues are welcome.
 
 <a id="license"></a>
 

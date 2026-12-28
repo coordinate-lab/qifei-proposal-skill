@@ -23,7 +23,7 @@ class StarPromptTests(unittest.TestCase):
             a.mkdir()
             b.mkdir()
             first = self.run_prompt(home, "--project", str(a))
-            self.assertIn("github.com/chenxupeng1990-eng/qifei-proposal-skill", first)
+            self.assertIn("github.com/coordinate-lab/qifei-proposal-skill", first)
             self.assertEqual(self.run_prompt(home, "--project", str(a)), "")
             self.assertEqual(list(a.iterdir()), [])  # the project folder is not touched
             self.run_prompt(home, "off")
